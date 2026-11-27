@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets: never commit
+app/google-services.json
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+*.apk
+
+# Firebase config for the app
+firebase.properties

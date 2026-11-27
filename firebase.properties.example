@@ -1,0 +1,4 @@
+# Copy to firebase.properties and fill in (Firebase console > Project settings > Your apps > Web app).
+apiKey=
+projectId=
+appId=
